@@ -14,6 +14,8 @@ export const SITE = {
   name: 'TrialTree',
   /** The board's inbox: general contact and, for now, donations. */
   contactEmail: 'TrialTreeBoard@gmail.com',
+  /** The email address TrialTree's Zelle account is registered to. */
+  zelleEmail: 'TrialTreeBoard@gmail.com',
   /**
    * Not yet confirmed. Set to e.g. { handle: '@name', url: 'https://www.instagram.com/name/' }
    * and the footer and About page show a "Follow us" link; while null they show nothing.

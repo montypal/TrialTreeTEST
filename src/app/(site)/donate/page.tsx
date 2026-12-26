@@ -121,8 +121,18 @@ export default function DonatePage() {
 
       <Section id="how-to-give" title="How to give">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-card sm:p-6">
-          <p className="text-[15px] leading-7 text-slate-600">
-            For now, giving starts with an email to the TrialTree board.
+          {/* Zelle has no link to follow: it is a transfer to an email address
+              from the donor's own banking app, so the address is spelled out. */}
+          <div className="rounded-xl border border-blue-200 bg-blue-50 p-4">
+            <p className="text-xs font-bold uppercase tracking-wide text-blue-800">Give with Zelle</p>
+            <p className="mt-1 text-[15px] leading-7 text-slate-700">
+              In your banking app, send a Zelle payment to{' '}
+              <span className="break-all font-semibold text-slate-900">{SITE.zelleEmail}</span>.
+            </p>
+          </div>
+
+          <p className="mt-4 text-[15px] leading-7 text-slate-600">
+            You can also email the TrialTree board, to ask a question or to let us know about your gift.
           </p>
 
           {/* The first live channel is the primary action; any later ones sit
@@ -166,7 +176,8 @@ export default function DonatePage() {
                 1
               </span>
               <p className="min-w-0 text-sm leading-relaxed text-slate-600">
-                You email us. A line saying you would like to give is enough.
+                Send your gift by Zelle to {SITE.zelleEmail}, or email us if you would like to arrange
+                something else.
               </p>
             </li>
             <li className="flex gap-3">
@@ -177,7 +188,7 @@ export default function DonatePage() {
                 2
               </span>
               <p className="min-w-0 text-sm leading-relaxed text-slate-600">
-                We reply with how to give.
+                Email us your name if you would like a thank-you. Zelle shows us a name and an amount, nothing more.
               </p>
             </li>
           </ol>
@@ -186,7 +197,7 @@ export default function DonatePage() {
         {/* Two plain statements rather than a placeholder box: what is not
             possible yet, and what a donor should not assume. */}
         <ul className="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-600">
-          <li>Online giving by card or PayPal isn&rsquo;t available yet.</li>
+          <li>Giving by card or PayPal isn&rsquo;t available yet; Zelle and email are the ways to give for now.</li>
           <li>
             Nonprofit status and an EIN will be listed here once they are confirmed. Until then,
             please don&rsquo;t assume a gift to TrialTree is tax-deductible.
